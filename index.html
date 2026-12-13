@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#071321"><title>Energy Escape — 10 Levels</title><link rel="icon" type="image/svg+xml" href="assets/energy-escape-logo.svg"><link rel="stylesheet" href="style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#071321"><title>Energy Escape — 100 Levels</title><link rel="icon" type="image/svg+xml" href="assets/energy-escape-logo.svg"><link rel="stylesheet" href="style.css"></head>
 <body><main class="app">
 <header class="topbar"><div class="brand"><div class="logo"><img src="assets/energy-escape-logo.svg" alt="Energy Escape logo"></div><div><p class="eyebrow">ARCADE PUZZLE ADVENTURE</p><h1>Energy Escape</h1></div></div><div class="top-actions"><button class="icon-btn" id="soundBtn" aria-label="Toggle sound">🔊 Sound ON</button><button class="icon-btn" id="dashboardBtn">▦ Dashboard</button></div></header>
-<section class="dashboard panel" id="dashboard"><div class="section-head"><div><p class="eyebrow">YOUR MISSION</p><h2>Mission dashboard</h2><p class="muted">Choose an unlocked level and keep your energy moving.</p></div><div class="total-score"><small>TOTAL SCORE</small><strong id="totalScore">0</strong></div></div><div class="dash-stats"><div><small>PLAYER</small><b id="dashPlayer">Not selected</b></div><div><small>LEVELS CLEARED</small><b id="clearedCount">0 / 10</b></div><div><small>BEST PROGRESS</small><b id="bestLevel">Level 1</b></div></div><div class="level-grid" id="levelGrid"></div><div class="dashboard-foot"><span>🔒 Complete levels to unlock the next challenge.</span><button id="continueBtn">Continue ▶</button></div></section>
+<section class="dashboard panel" id="dashboard"><div class="section-head"><div><p class="eyebrow">YOUR MISSION</p><h2>Mission dashboard</h2><p class="muted">Choose an unlocked level and keep your energy moving.</p></div><div class="total-score"><small>TOTAL SCORE</small><strong id="totalScore">0</strong></div></div><div class="dash-stats"><div><small>PLAYER</small><b id="dashPlayer">Not selected</b></div><div><small>LEVELS CLEARED</small><b id="clearedCount">0 / 100</b></div><div><small>BEST PROGRESS</small><b id="bestLevel">Level 1</b></div></div><div class="level-grid" id="levelGrid"></div><div class="dashboard-foot"><span>🔒 Complete levels to unlock the next challenge.</span><button id="continueBtn">Continue ▶</button></div></section>
 <section class="game-view hidden" id="gameView">
 <div class="level-panel panel"><div><p class="eyebrow">CURRENT MISSION</p><h2 id="levelTitle">Level 1 · First Spark</h2><p class="muted" id="levelDesc"></p></div><div class="level-progress" id="levelProgress"></div></div>
 <div class="stats"><div class="stat"><small>ENERGY</small><b id="energy">0 / 10</b></div><div class="stat"><small>LEVEL SCORE</small><b id="score">0</b></div><div class="stat"><small>STATUS</small><b id="status">Collect orbs</b></div></div>
@@ -11,7 +11,7 @@
 </section>
 <div class="modal" id="characterModal"><div class="modal-card"><div class="modal-icon">🚀</div><p class="eyebrow">WELCOME, EXPLORER</p><h2>Choose your runner</h2><p class="muted">Pick a character to begin your energy escape.</p><div class="character-options"><button class="character-choice selected" data-character="male"><span>👨‍🚀</span><b>Male</b></button><button class="character-choice" data-character="female"><span>👩‍🚀</span><b>Female</b></button></div><button class="start-btn" id="startBtn">Start adventure →</button></div></div>
 <div class="modal hidden" id="resultModal"><div class="modal-card"><div class="modal-icon" id="resultIcon">⚡</div><p class="eyebrow" id="resultEyebrow">MISSION COMPLETE</p><h2 id="resultTitle">Level complete!</h2><p class="muted" id="resultText"></p><div class="result-actions"><button class="start-btn" id="nextBtn">Next level →</button><button class="wide-btn secondary" id="resultDashBtn">Dashboard</button></div></div></div>
-<footer>Energy Escape · 10 missions · Progress saves automatically on this device.</footer></main>
+<footer>Energy Escape · 100 missions · Progress saves automatically on this device.</footer></main>
 <script>window.ENERGY_LEVELS=[];</script>
 <script src="levels/level1.js"></script>
 <script src="levels/level2.js"></script>
@@ -23,4 +23,94 @@
 <script src="levels/level8.js"></script>
 <script src="levels/level9.js"></script>
 <script src="levels/level10.js"></script>
+<script src="levels/level11.js"></script>
+<script src="levels/level12.js"></script>
+<script src="levels/level13.js"></script>
+<script src="levels/level14.js"></script>
+<script src="levels/level15.js"></script>
+<script src="levels/level16.js"></script>
+<script src="levels/level17.js"></script>
+<script src="levels/level18.js"></script>
+<script src="levels/level19.js"></script>
+<script src="levels/level20.js"></script>
+<script src="levels/level21.js"></script>
+<script src="levels/level22.js"></script>
+<script src="levels/level23.js"></script>
+<script src="levels/level24.js"></script>
+<script src="levels/level25.js"></script>
+<script src="levels/level26.js"></script>
+<script src="levels/level27.js"></script>
+<script src="levels/level28.js"></script>
+<script src="levels/level29.js"></script>
+<script src="levels/level30.js"></script>
+<script src="levels/level31.js"></script>
+<script src="levels/level32.js"></script>
+<script src="levels/level33.js"></script>
+<script src="levels/level34.js"></script>
+<script src="levels/level35.js"></script>
+<script src="levels/level36.js"></script>
+<script src="levels/level37.js"></script>
+<script src="levels/level38.js"></script>
+<script src="levels/level39.js"></script>
+<script src="levels/level40.js"></script>
+<script src="levels/level41.js"></script>
+<script src="levels/level42.js"></script>
+<script src="levels/level43.js"></script>
+<script src="levels/level44.js"></script>
+<script src="levels/level45.js"></script>
+<script src="levels/level46.js"></script>
+<script src="levels/level47.js"></script>
+<script src="levels/level48.js"></script>
+<script src="levels/level49.js"></script>
+<script src="levels/level50.js"></script>
+<script src="levels/level51.js"></script>
+<script src="levels/level52.js"></script>
+<script src="levels/level53.js"></script>
+<script src="levels/level54.js"></script>
+<script src="levels/level55.js"></script>
+<script src="levels/level56.js"></script>
+<script src="levels/level57.js"></script>
+<script src="levels/level58.js"></script>
+<script src="levels/level59.js"></script>
+<script src="levels/level60.js"></script>
+<script src="levels/level61.js"></script>
+<script src="levels/level62.js"></script>
+<script src="levels/level63.js"></script>
+<script src="levels/level64.js"></script>
+<script src="levels/level65.js"></script>
+<script src="levels/level66.js"></script>
+<script src="levels/level67.js"></script>
+<script src="levels/level68.js"></script>
+<script src="levels/level69.js"></script>
+<script src="levels/level70.js"></script>
+<script src="levels/level71.js"></script>
+<script src="levels/level72.js"></script>
+<script src="levels/level73.js"></script>
+<script src="levels/level74.js"></script>
+<script src="levels/level75.js"></script>
+<script src="levels/level76.js"></script>
+<script src="levels/level77.js"></script>
+<script src="levels/level78.js"></script>
+<script src="levels/level79.js"></script>
+<script src="levels/level80.js"></script>
+<script src="levels/level81.js"></script>
+<script src="levels/level82.js"></script>
+<script src="levels/level83.js"></script>
+<script src="levels/level84.js"></script>
+<script src="levels/level85.js"></script>
+<script src="levels/level86.js"></script>
+<script src="levels/level87.js"></script>
+<script src="levels/level88.js"></script>
+<script src="levels/level89.js"></script>
+<script src="levels/level90.js"></script>
+<script src="levels/level91.js"></script>
+<script src="levels/level92.js"></script>
+<script src="levels/level93.js"></script>
+<script src="levels/level94.js"></script>
+<script src="levels/level95.js"></script>
+<script src="levels/level96.js"></script>
+<script src="levels/level97.js"></script>
+<script src="levels/level98.js"></script>
+<script src="levels/level99.js"></script>
+<script src="levels/level100.js"></script>
 <script src="script.js"></script></body></html>
