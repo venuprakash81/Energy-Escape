@@ -1,0 +1,7 @@
+window.ENERGY_LEVELS.push({
+  name: "Gravity Labyrinth 475",
+  tag: "Expert",
+  description: "Level 475: extreme route planning. Collect all 10 energy orbs, avoid 18 hazards, and reach the exit.",
+  orbs: [[8, 9], [1, 2], [9, 2], [3, 7], [5, 4], [8, 5], [6, 1], [3, 1], [4, 9], [1, 6]],
+  hazards: [[1, 8], [2, 7], [2, 9], [3, 3], [3, 4], [4, 4], [4, 5], [4, 6], [4, 7], [5, 7], [6, 7], [7, 1], [7, 2], [8, 1], [8, 2], [8, 3], [8, 4], [9, 1]]
+});

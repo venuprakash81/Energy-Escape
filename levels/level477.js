@@ -1,0 +1,7 @@
+window.ENERGY_LEVELS.push({
+  name: "Solar Crossing 477",
+  tag: "Expert",
+  description: "Level 477: extreme route planning. Collect all 10 energy orbs, avoid 18 hazards, and reach the exit.",
+  orbs: [[8, 9], [1, 2], [9, 1], [4, 6], [7, 4], [4, 1], [9, 6], [3, 4], [6, 2], [7, 7]],
+  hazards: [[1, 6], [1, 8], [2, 7], [2, 8], [3, 7], [3, 8], [4, 7], [4, 9], [5, 1], [5, 8], [5, 9], [6, 6], [6, 8], [7, 5], [8, 3], [8, 5], [8, 6], [9, 5]]
+});

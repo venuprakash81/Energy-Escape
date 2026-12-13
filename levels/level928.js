@@ -1,0 +1,7 @@
+window.ENERGY_LEVELS.push({
+  name: "Solar Core 928",
+  tag: "Extreme",
+  description: "Level 928: extreme route planning. Collect all 10 energy orbs, avoid 30 hazards, and reach the exit.",
+  orbs: [[8, 9], [1, 2], [3, 7], [9, 3], [5, 4], [1, 9], [4, 1], [4, 9], [7, 7], [3, 3]],
+  hazards: [[1, 5], [1, 7], [2, 1], [2, 3], [2, 4], [2, 6], [3, 5], [3, 8], [4, 8], [5, 2], [5, 5], [5, 9], [6, 1], [6, 2], [6, 3], [6, 6], [6, 7], [7, 1], [7, 2], [7, 3], [7, 4], [7, 6], [7, 8], [8, 1], [8, 2], [8, 4], [8, 6], [9, 1], [9, 2], [9, 8]]
+});
