@@ -1,1 +1,1 @@
-window.ENERGY_LEVELS.push({name:'Red Alert',tag:'Easy',description:'Keep clear of the red hazard tiles.',orbs:[[4, 1], [7, 5], [2, 8]],hazards:[[3, 3], [7, 7]]});
+window.ENERGY_LEVELS.push({name:'Red Alert',tag:'Easy',description:'Keep clear of the red hazard tiles.',orbs:[[4, 1], [7, 5], [2, 8], [5, 3], [6, 3], [7, 3], [8, 3], [9, 3], [1, 4], [2, 4]],hazards:[[3, 3], [7, 7]]});

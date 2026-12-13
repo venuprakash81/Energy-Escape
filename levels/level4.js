@@ -1,1 +1,1 @@
-window.ENERGY_LEVELS.push({name:'Power Grid',tag:'Medium',description:'The grid is getting more dangerous. Plan ahead.',orbs:[[8, 2], [2, 6], [8, 8]],hazards:[[5, 2], [3, 5], [7, 6]]});
+window.ENERGY_LEVELS.push({name:'Power Grid',tag:'Medium',description:'The grid is getting more dangerous. Plan ahead.',orbs:[[8, 2], [2, 6], [8, 8], [3, 4], [4, 4], [5, 4], [6, 4], [7, 4], [8, 4], [9, 4]],hazards:[[5, 2], [3, 5], [7, 6]]});

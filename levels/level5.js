@@ -1,1 +1,1 @@
-window.ENERGY_LEVELS.push({name:'Crossfire',tag:'Medium',description:'More hazards guard the energy orbs.',orbs:[[2, 2], [8, 4], [4, 8]],hazards:[[5, 1], [5, 4], [2, 7], [8, 7]]});
+window.ENERGY_LEVELS.push({name:'Crossfire',tag:'Medium',description:'More hazards guard the energy orbs.',orbs:[[2, 2], [8, 4], [4, 8], [1, 5], [2, 5], [3, 5], [4, 5], [5, 5], [6, 5], [7, 5]],hazards:[[5, 1], [5, 4], [2, 7], [8, 7]]});

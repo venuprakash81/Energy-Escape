@@ -10,7 +10,7 @@ HOW TO PLAY
 - Choose Male or Female runner.
 - Select an unlocked level from the dashboard.
 - Collect all 3 energy orbs (✦), avoid hazards (⚠), then reach the exit (⇧).
-- On mobile, tap the directional pad. On desktop, use Arrow Keys or W/A/S/D.
+- On touch screens, swipe directly on the game board (left/right/up/down). No direction buttons are displayed. On desktop, use Arrow Keys or W/A/S/D.
 - Touching a hazard restarts the current level.
 - Use the Sound ON/OFF button to control sound effects.
 - Progress and score save automatically in this browser on this device.
