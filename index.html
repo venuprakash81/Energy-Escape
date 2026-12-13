@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#071321"><title>Energy Escape — 10 Levels</title><link rel="icon" type="image/svg+xml" href="assets/energy-escape-logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header class="topbar"><div class="brand"><div class="logo"><img src="assets/energy-escape-logo.svg" alt="Energy Escape logo"></div><div><p class="eyebrow">ARCADE PUZZLE ADVENTURE</p><h1>Energy Escape</h1></div></div><div class="top-actions"><button class="icon-btn" id="soundBtn" aria-label="Toggle sound">🔊 Sound ON</button><button class="icon-btn" id="dashboardBtn">▦ Dashboard</button></div></header>
+<section class="dashboard panel" id="dashboard"><div class="section-head"><div><p class="eyebrow">YOUR MISSION</p><h2>Mission dashboard</h2><p class="muted">Choose an unlocked level and keep your energy moving.</p></div><div class="total-score"><small>TOTAL SCORE</small><strong id="totalScore">0</strong></div></div><div class="dash-stats"><div><small>PLAYER</small><b id="dashPlayer">Not selected</b></div><div><small>LEVELS CLEARED</small><b id="clearedCount">0 / 10</b></div><div><small>BEST PROGRESS</small><b id="bestLevel">Level 1</b></div></div><div class="level-grid" id="levelGrid"></div><div class="dashboard-foot"><span>🔒 Complete levels to unlock the next challenge.</span><button id="continueBtn">Continue ▶</button></div></section>
+<section class="game-view hidden" id="gameView">
+<div class="level-panel panel"><div><p class="eyebrow">CURRENT MISSION</p><h2 id="levelTitle">Level 1 · First Spark</h2><p class="muted" id="levelDesc"></p></div><div class="level-progress" id="levelProgress"></div></div>
+<div class="stats"><div class="stat"><small>ENERGY</small><b id="energy">0 / 3</b></div><div class="stat"><small>LEVEL SCORE</small><b id="score">0</b></div><div class="stat"><small>STATUS</small><b id="status">Collect orbs</b></div></div>
+<div class="game-layout"><div class="board-wrap"><div id="board" class="board" role="grid" aria-label="Energy Escape maze"></div></div><aside class="side-panel panel"><div class="player-card"><div class="avatar" id="playerAvatar">🧑‍🚀</div><div><small>YOUR RUNNER</small><b id="playerName">Explorer</b></div></div><div class="legend"><span>✦ Energy orb</span><span>⚠ Hazard</span><span>⇧ Exit</span></div><p class="hint" id="message">Collect all 3 energy orbs to unlock the exit.</p><button class="wide-btn" id="restartBtn">↻ Restart level</button><button class="wide-btn secondary" id="backDashboardBtn">▦ Level dashboard</button></aside></div>
+<div class="mobile-controls"><p>Tap the arrows to move</p><div class="pad"><span></span><button data-dir="up" aria-label="Move up">▲</button><span></span><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div></div>
+</section>
+<div class="modal" id="characterModal"><div class="modal-card"><div class="modal-icon">🚀</div><p class="eyebrow">WELCOME, EXPLORER</p><h2>Choose your runner</h2><p class="muted">Pick a character to begin your energy escape.</p><div class="character-options"><button class="character-choice selected" data-character="male"><span>👨‍🚀</span><b>Male</b></button><button class="character-choice" data-character="female"><span>👩‍🚀</span><b>Female</b></button></div><button class="start-btn" id="startBtn">Start adventure →</button></div></div>
+<div class="modal hidden" id="resultModal"><div class="modal-card"><div class="modal-icon" id="resultIcon">⚡</div><p class="eyebrow" id="resultEyebrow">MISSION COMPLETE</p><h2 id="resultTitle">Level complete!</h2><p class="muted" id="resultText"></p><div class="result-actions"><button class="start-btn" id="nextBtn">Next level →</button><button class="wide-btn secondary" id="resultDashBtn">Dashboard</button></div></div></div>
+<footer>Energy Escape · 10 missions · Progress saves automatically on this device.</footer></main>
+<script>window.ENERGY_LEVELS=[];</script>
+<script src="levels/level1.js"></script>
+<script src="levels/level2.js"></script>
+<script src="levels/level3.js"></script>
+<script src="levels/level4.js"></script>
+<script src="levels/level5.js"></script>
+<script src="levels/level6.js"></script>
+<script src="levels/level7.js"></script>
+<script src="levels/level8.js"></script>
+<script src="levels/level9.js"></script>
+<script src="levels/level10.js"></script>
+<script src="script.js"></script></body></html>

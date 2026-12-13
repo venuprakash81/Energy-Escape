@@ -1,0 +1,1 @@
+window.ENERGY_LEVELS.push({name:'Final Escape',tag:'Final Boss',description:'The ultimate energy run. Collect all orbs and escape!',orbs:[[9, 1], [1, 9], [6, 6]],hazards:[[3, 1], [5, 2], [8, 3], [3, 5], [7, 5], [4, 8], [8, 8], [5, 9]]});

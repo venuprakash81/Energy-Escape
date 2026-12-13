@@ -1,0 +1,1 @@
+window.ENERGY_LEVELS.push({name:'Overload',tag:'Hard',description:'Stay calm. Collect every orb before reaching the exit.',orbs:[[2, 5], [6, 2], [9, 7]],hazards:[[4, 1], [7, 1], [3, 4], [7, 5], [5, 8]]});

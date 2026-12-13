@@ -1,0 +1,1 @@
+window.ENERGY_LEVELS.push({name:'Dark Sector',tag:'Hard',description:'The exit is far away. Avoid the hazard clusters.',orbs:[[8, 1], [1, 8], [6, 6]],hazards:[[3, 1], [5, 3], [8, 4], [3, 7], [7, 8]]});

@@ -1,0 +1,1 @@
+window.ENERGY_LEVELS.push({name:'Core Meltdown',tag:'Expert',description:'One more step toward the core. Every move matters.',orbs:[[5, 1], [1, 5], [9, 9]],hazards:[[2, 2], [4, 4], [7, 4], [4, 7], [8, 7], [6, 9]]});
