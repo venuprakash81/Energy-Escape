@@ -1,1 +1,1 @@
-window.ENERGY_LEVELS.push({name:'Broken Circuit',tag:'Easy',description:'A few hazards have appeared. Watch your route.',orbs:[[2, 4], [6, 2], [9, 8], [7, 2], [8, 2], [9, 2], [1, 3], [2, 3], [3, 3], [4, 3]],hazards:[[4, 3]]});
+window.ENERGY_LEVELS.push({name:'Broken Circuit',tag:'Easy',description:'A few hazards have appeared. Watch your route.',orbs:[[2, 4], [6, 2], [9, 8], [7, 2], [8, 2], [9, 2], [1, 3], [2, 3], [3, 3], [5, 3]],hazards:[[4, 3]]});

@@ -1,1 +1,1 @@
-window.ENERGY_LEVELS.push({name:'Neon Maze',tag:'Medium',description:'A longer route and a tighter hazard field.',orbs:[[6, 1], [1, 7], [9, 5], [8, 5], [1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6]],hazards:[[3, 2], [7, 3], [4, 6], [8, 8]]});
+window.ENERGY_LEVELS.push({name:'Neon Maze',tag:'Medium',description:'A longer route and a tighter hazard field.',orbs:[[6, 1], [1, 7], [9, 5], [8, 5], [1, 6], [2, 6], [3, 6], [7, 6], [5, 6], [6, 6]],hazards:[[3, 2], [7, 3], [4, 6], [8, 8]]});
